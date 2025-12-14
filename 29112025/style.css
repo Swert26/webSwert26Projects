@@ -1,0 +1,158 @@
+.main__container{
+    max-width: 1280px;
+    margin: 0px auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.main__right h1{
+    font-family: Inter;
+font-weight: 900;
+font-size: 52px;
+line-height: 62px;
+letter-spacing: 0%;
+
+}
+
+.main__right p{
+    font-family: Inter;
+font-weight: 500;
+font-size: 20px;
+line-height: 32px;
+letter-spacing: 0%;
+
+}
+
+.btn{
+    width: 312;
+height: 64;
+opacity: 1;
+border-radius: 8px;
+padding-top: 8px;
+padding-right: 32px;
+padding-bottom: 8px;
+padding-left: 32px;
+gap: 10px;
+background: #F50E30;
+border: none;
+color:white;
+
+}
+
+.main__img{
+    width: 716px;
+height: 517px;
+opacity: 1;
+
+}
+
+.upper__help h1{
+    font-family: Inter;
+font-weight: 800;
+font-size: 44px;
+line-height: 54px;
+letter-spacing: 0%;
+text-align: center;
+
+}
+
+.upper__help p{
+    font-family: Inter;
+font-weight: 400;
+font-size: 24px;
+line-height: 32px;
+letter-spacing: 0%;
+text-align: center;
+
+}
+
+.upper__help{
+    text-align: center;
+}
+
+.lnk{
+    color: white;
+    text-decoration: none;
+}
+
+.help__card{
+    width: 411px;
+height: 264px;
+opacity: 1;
+border-radius: 20px;
+box-shadow: 0px 2px 16px 0px #00000014;
+background-color: #FFFFFF;
+}
+
+body{
+    background-color: #F4F6F8;
+;
+}
+
+.help__card h4{
+    margin-top: 24px;
+    margin-left: 32px;
+    font-family: Inter;
+font-weight: 700;
+font-size: 36px;
+line-height: 44px;
+letter-spacing: 0%;
+
+}
+
+.help__card p{
+    font-family: Inter;
+font-weight: 400;
+font-size: 16px;
+line-height: 28px;
+letter-spacing: 0%;
+margin-left: 32px;
+
+}
+
+.key{
+    width: 94px;
+height: 82px;
+margin-left: 287px;
+margin-top: -50px;
+}
+
+.car{
+    width: 221px;
+height: 120px;
+margin-left: 177px;
+margin-top: -60px;
+
+}
+
+.stonks{
+    width: 222px;
+height: 127px;
+margin-left: 173px;
+margin-top: -80px;
+
+}
+
+.help__cards{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.help__btn{
+    margin-bottom: 30px;
+}
+
+.about__service__img{
+    background-color: red;
+    border-radius: 50%;
+   
+    width: 52px;
+    height: 52px;
+
+  
+}
+.about__service__img img{
+
+    margin: 8px;
+}
