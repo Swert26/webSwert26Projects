@@ -1,0 +1,546 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.main__container {
+  max-width: 1280px;
+  margin: 0px auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+.main__right h1 {
+  font-family: Inter;
+  font-weight: 900;
+  font-size: 52px;
+  line-height: 62px;
+  letter-spacing: 0%;
+}
+
+.main__right p {
+  font-family: Inter;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 32px;
+  letter-spacing: 0%;
+}
+
+.btn {
+  width: 312;
+  height: 64;
+  opacity: 1;
+  border-radius: 8px;
+  padding-top: 8px;
+  padding-right: 32px;
+  padding-bottom: 8px;
+  padding-left: 32px;
+  gap: 10px;
+  background: #f50e30;
+  border: none;
+  color: white;
+}
+
+.main__img {
+  width: 716px;
+  height: 517px;
+  opacity: 1;
+}
+
+.upper__help h1 {
+  font-family: Inter;
+  font-weight: 800;
+  font-size: 44px;
+  line-height: 54px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+.upper__help p {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+.upper__help {
+  text-align: center;
+}
+
+.lnk {
+  color: white;
+  text-decoration: none;
+}
+
+.help__card {
+  width: 411px;
+  height: 264px;
+  opacity: 1;
+  border-radius: 20px;
+  box-shadow: 0px 2px 16px 0px #00000014;
+  background-color: #ffffff;
+}
+
+body {
+  background-color: #f4f6f8;
+}
+
+.help__card h4 {
+  margin-top: 24px;
+  margin-left: 32px;
+  font-family: Inter;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 44px;
+  letter-spacing: 0%;
+}
+
+.help__card p {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 28px;
+  letter-spacing: 0%;
+  margin-left: 32px;
+}
+
+.key {
+  width: 94px;
+  height: 82px;
+  margin-left: 287px;
+  margin-top: -50px;
+}
+
+.car {
+  width: 221px;
+  height: 120px;
+  margin-left: 177px;
+  margin-top: -60px;
+}
+
+.stonks {
+  width: 222px;
+  height: 127px;
+  margin-left: 173px;
+  margin-top: -80px;
+}
+
+.help__cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.help__btn {
+  margin-bottom: 30px;
+}
+
+.about__service__img {
+  background-color: red;
+  border-radius: 50%;
+
+  width: 52px;
+  height: 52px;
+}
+.about__service__img img {
+  margin: 8px;
+}
+
+.about__container {
+  margin-top: 30px;
+  gap: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+.about__service {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.about__right h4 {
+  font-family: Inter;
+  font-weight: 900;
+  font-size: 44px;
+  line-height: 54px;
+  letter-spacing: 0%;
+}
+
+.about__right p {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0%;
+}
+
+.about__service span {
+  font-family: Inter;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: 0%;
+}
+
+.about__small__text {
+  font-family: Inter;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  margin-bottom: 10px;
+  border: 1px solid #fa002c26;
+  padding-left: 20px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-right: 34px;
+  border-radius: 10px;
+}
+
+.sovet {
+  gap: 30px;
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.sovet__img {
+  width: 612;
+  height: 357;
+}
+
+.sovet__left h4 {
+  font-family: Inter;
+  font-weight: 700;
+  font-size: 44px;
+  line-height: 54px;
+  letter-spacing: 0%;
+}
+
+.sovet__left p {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 24px;
+  letter-spacing: 0%;
+}
+
+.car__card {
+  width: 364px;
+  padding: 24px;
+  background-color: #ffffff;
+  background: #ffffff;
+  border-radius: 10px;
+}
+
+.car__info {
+  display: flex;
+  align-items: center;
+}
+
+.line {
+  border-bottom: 1px dashed rgba(0, 0, 0, 0.5);
+  flex-grow: 1;
+  margin: 10px 10px 10px 10px;
+}
+
+.cars__title {
+  font-family: Inter;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 24px;
+  line-height: 36px;
+  letter-spacing: 0%;
+}
+
+.info {
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0%;
+  vertical-align: bottom;
+  color: rgba(0, 0, 0, 0.5);
+}
+
+.mean {
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 20px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: right;
+}
+
+.cars__p {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 28px;
+  letter-spacing: 0%;
+}
+
+.cars__container {
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+.price1,
+.price2 {
+  display: flex;
+}
+
+.line2 {
+  border-bottom: 1px dashed rgba(0, 0, 0, 0);
+  flex-grow: 1;
+  margin: 10px 10px 10px 10px;
+}
+
+.price1__info,
+.price2__info {
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0%;
+}
+
+.price1__mean {
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 24px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: right;
+}
+
+.price2__mean {
+  font-family: Inter;
+  font-weight: 900;
+  font-style: Black;
+  font-size: 24px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  color: #fa002c;
+}
+
+.cars__cards {
+  display: flex;
+  justify-content: space-around;
+}
+
+.prosmotr {
+  margin: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 77px;
+}
+
+.prosmotr__right {
+  justify-content: center;
+}
+.prosmotr__right h4 {
+  margin: 0px;
+}
+
+.prosmotr__red {
+  color: #f50e30;
+  font-family: Inter;
+  font-weight: 700;
+  font-size: 44px;
+  line-height: 54px;
+  letter-spacing: 0%;
+}
+
+.prosmotr__text {
+  margin: 0px;
+  font-family: Inter;
+  font-weight: 700;
+  font-size: 44px;
+  line-height: 54px;
+  letter-spacing: 0%;
+}
+
+.garant__cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.garant__container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+.garant__card {
+  display: flex;
+  width: 411px;
+  height: 160px;
+  border-radius: 20px;
+  background-color: #ffffff;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.garant__card img {
+  width: 60px;
+  height: 60px;
+}
+
+.garant__zagalovok {
+  text-align: center;
+  font-family: Inter;
+  font-weight: 800;
+  font-size: 44px;
+  line-height: 54px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+.garant__text {
+  font-family: Inter;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 36px;
+  letter-spacing: 0%;
+}
+
+.garant__text2 {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0%;
+}
+
+.lnk__red {
+  color: #f50e30;
+  text-decoration: none;
+  font-family: Inter;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 20px;
+  line-height: 24px;
+  letter-spacing: 0%;
+}
+
+.garant__dogovor {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.premium__ssha {
+  justify-items: center;
+}
+
+.premium__ssha__2 {
+  width: 457px;
+  padding-left: 44px;
+  padding-right: 18px;
+  padding-right: 50px;
+  border-radius: 20px;
+  background-color: #ffffff;
+}
+
+.premium__ssha__1 {
+  width: 643px;
+  padding-left: 44px;
+  border-radius: 20px;
+  background-color: #ffffff;
+}
+
+.premium__ssha__inner {
+  display: flex;
+
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.premium__ssha__h4 {
+  font-family: Inter;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 44px;
+  letter-spacing: 0%;
+}
+
+.premium__ssha__p {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 32px;
+  letter-spacing: 0%;
+}
+
+.sravneniye__card {
+  width: 411px;
+
+  top: 387px;
+  left: 499px;
+  opacity: 1;
+  gap: 24px;
+}
+.sravneniye {
+  justify-items: center;
+}
+
+.sravneniye__cards {
+  display: flex;
+  justify-content: center;
+  width: 1280px;
+  top: 268px;
+  left: 319px;
+  opacity: 1;
+  padding: 180px;
+  gap: 30px;
+}
+
+.sravneniye__logo {
+  width: 363px;
+  height: 237px;
+  opacity: 1;
+  border-radius: 12px;
+}
+
+.sravneniye__text__container {
+  display: flex;
+  gap: 30px;
+}
+
+.sravneniye__h4 {
+  font-family: Inter;
+  font-weight: 800;
+  font-style: Extra Bold;
+  font-size: 26px;
+  line-height: 54px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+.vs {
+  font-family: Inter;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 44px;
+  line-height: 54px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+.sravneniye__post {
+  padding-left: 675px;
+}
